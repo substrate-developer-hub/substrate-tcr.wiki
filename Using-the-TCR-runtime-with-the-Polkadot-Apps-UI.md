@@ -1,0 +1,1 @@
+The Substrate TCR runtime can be tested and used with the Polkadot Apps UI. This wiki will walk you through the corresponding steps.
