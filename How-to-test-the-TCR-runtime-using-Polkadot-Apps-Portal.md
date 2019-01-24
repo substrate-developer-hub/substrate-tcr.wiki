@@ -2,7 +2,7 @@ The Substrate TCR runtime can be tested and used with the Polkadot Apps UI. This
 
 ## Step 0: Load the custom type definitions into the Apps portal
 
-Paste the following JSON in a file and load it in the portal using the custom type definitions input in the settings page of the portal. This is essential for querying the state of the runtime as the types used are custom and the portal needs to know their details.
+Paste the following JSON in a file and load it using the custom type definitions input in the settings page of the portal. This is essential for querying the state of the runtime as the types used are custom and the portal needs to know their details.
 
 ```json
 {
@@ -46,11 +46,11 @@ To initialize the TCR, call the `init()` function under the `tcr` extrinsic sect
 
 ![Initialize TCR runtime](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/init.png)
 
-Once the TCR is initialized, transfer some tokens to another account from the account used to initialize the TCR. We need the token with at least 2 accounts so that they can be proposers and challengers (as the same account cannot be used for propose and challenge operations on same listing item).
+Once the TCR is initialized, transfer some tokens to another account from the account used to initialize the TCR. We need the token with at least 2 accounts so that they can be proposers and challengers (as the same account cannot be used to `propose` and `challenge` the same listing item).
 
 ![token transfer](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/token-transfer.png)
 
-Also transfer some of the native token using the built in `Balances` module to the other account (`Bob` in this case) so that it can submit transactions.
+Also, transfer some of the native token using the built-in `Balances` module to the other account (`Bob` in this case) so that it can submit transactions.
 
 At this point, we have the initial configuration of the TCR set. We also have 2 accounts (`Alice` and `Bob` in this case) with enough of both the TCR token and native token in their wallets. We are good to go with the curation game.
 
@@ -76,7 +76,7 @@ Once a listing is challenged, it can be voted on. Call the `vote` function with 
 
 ![query-listing](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/query-listing.png)
 
-The Yes/No drop down is for selecting whether you support the listing's addition to the regsitry or not. This is the vote value.
+The Yes/No drop down is for selecting whether you support the listing's addition to the registry or not. This is the vote value.
 
 ![vote](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/vote.png)
 
@@ -90,7 +90,7 @@ After the commit period for the listing has passed (4 mins for this runtime, can
 
 The resolve function calculates the for votes and against votes and marks the listing accepted/rejected based on that.
 
-The resolve function will emit two events - `Resolved` for the challenge and `Accpeted` or `Rejected` for the listing.
+The resolve function will emit two events - `Resolved` for the challenge and `Accepted` or `Rejected` for the listing.
 
 ## Step 6: Claim reward
 
@@ -104,7 +104,7 @@ That's it. This completes the curation flow for a listing.
 
 ## Queries
 
-You can use the `Chain state` page of the portal to query other items also. See the following screenshots for reference.
+You can use the `Chain state` page of the portal to query other items too. See the following screenshots for reference.
 
 ### Challenge
 
@@ -122,6 +122,6 @@ You can use the `Chain state` page of the portal to query other items also. See 
 
 ![token balance](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/query-token%20balance.png)
 
-### Lising Hash
+### Listing Hash
 
 ![query-listing hash](https://raw.githubusercontent.com/gautamdhameja/substrate-tcr/master/docs/img/query-listing%20hash.png)
