@@ -1,8 +1,10 @@
-The Substrate TCR runtime can be tested and used with the Polkadot Apps UI. This wiki will walk you through the corresponding steps.
+The Substrate TCR runtime can be tested and used with the Polkadot Apps Portal. This wiki walks through the steps needed to do that.
 
 ## Step 0: Load the custom type definitions into the Apps portal
 
-Paste the following JSON in a file and load it using the custom type definitions input in the settings page of the portal. This is essential for querying the state of the runtime as the types used are custom and the portal needs to know their details.
+Paste the following JSON in a file and load that file in the `additional type definitions` input in the `developer` tab of `settings` page of the apps portal. Click `Save`. 
+
+This is essential for querying the state of the runtime as the types used are custom and the portal needs to know their details.
 
 ```json
 {
