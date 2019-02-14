@@ -37,7 +37,7 @@ This is essential for querying the state of the runtime as the types used are cu
         "deposit": "Balance",
         "claimed": "bool"
     },
-    "TokenBalance": "u64"
+    "TokenBalance": "u128"
 }
 ```
 
